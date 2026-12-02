@@ -1,0 +1,6 @@
+---
+app_image: "ghcr.io/veronikadmitrieva1402-spec/devops-ci-app"
+app_tag: "fed58c9a0f321e4021766b6fb41960f395dd3538"
+app_container_name: "devops-ci-app"
+app_host_port: 5000
+app_internal_port: 5000
